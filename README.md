@@ -19,6 +19,7 @@ This is a work-in-progress testing build, not an official release from Jubbstick
 * **Zero tolerance for piracy**: Only legitimate, user-dumped copies of the game are supported. Pirated ROMs, repacks, and bad dumps can cause crashes and contain bugs that simply don't exist in a proper dump / copy of the game. No game files, keys, or firmware are hosted here, and any discussion or requests involving piracy will be removed immediately to protect the project from DMCA takedowns.
 * **Be respectful**: Keep discussions family-friendly and treat everyone with basic decency.
 
+---
 # **Installing**
 There are two supported ways of installing the mod and which one you use will likely come down to your setup.  
 
@@ -39,7 +40,8 @@ There are two supported ways of installing the mod and which one you use will li
 * If using an emulator then you may have to adjust the load order of your mods or manually remove any conflicting files from the mod you want to be overwritten.
 * **IMPORTANT** RSTB Patch Info (ResourceSizeTable.srsizetable): The mod comes with an RSTB file (in the System folder) that is required to load it's model / texture changes. If you want to use any mod that adds or changes textures / models then you'll have to generate a new ResourceSizeTable.srsizetable to avoid crashing. This can be done with Heavens Tool amongst other tools.
 
-## **Known / Unfixable Issues**
+---
+# **Known / Unfixable Issues**
 * Flower plant icons replaced by new icons: This is essential until a means of adding new icons is available (likely via an exefs based approach or the like). As currently only replacement is possible.
 * Crashing / failing to load texture / models if used with other texture replacement mods. ACNH requires a ResourceSizeTable.srsizetable that accounts for these sorts of changes and therefor you'll have to build your own with HeavensTool or the like otherwise ACNH will allocate memory wrong and crash / have loading issues.
 
