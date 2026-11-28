@@ -49,6 +49,8 @@ Obviously some stuff had to change to get things working again. Thankfully thoug
 
 ### Added
 * **Stackable Items**: Fish, Insects, and Dive fish all stack now as do other things when possible like garbage (boots, tires. etc.) & clams.
+* **Buy Everything From Shopping Catalog**: Technically this is a feature I added for debugging (there's a lot of items added and testing them is hard since saved editors don't have their IDs, variants, etc.) but without using a save edited to have everything marked as found. This is functionally makes it so you can order anything you've previously found (made, purchased, etc.) before and with the vanilla limit of 5 items a day and gem tools run 72000 bells a tool (14400 for a gem) it feels fair enough. If at a latter date when I can confidently release a stable update I'll consider removing / adding a version without this if desire is there for it. **Important** Please don't buy quest items or things you obviously should from the catalog like bride building kits, wisp soul pieces, etc.
+* **More Usable Items In The Paradise Planning DLC**: I enabled more item types for usage in the Paradise Planning DLC / Photo Studio as honestly the whole point of them is customization and design so it kind of only made sense to do so. Besides some of the mods items use odd types behind the scene so they'd be unavailable for use is vacation homes and such otherwise. That said none of the new stuff breaks anything and it still follows the normal find it first to use it rule as in vanilla.
 
 ### Changed
 * **Bait Bulk Crafting**: Technically ACNH now supports bulk crafting natively, but I did attempt to port the changes over anyway.
