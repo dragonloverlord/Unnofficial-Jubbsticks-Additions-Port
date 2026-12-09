@@ -23,6 +23,8 @@ This is a work-in-progress testing build, not an official release from Jubbstick
 # **Installing**
 There are two supported ways of installing the mod and which one you use will likely come down to your setup.  
 
+### **Regardless of Install Method, Device, or Emulator Make Sure To Have Made A Save And Have Completed The Tutorial BEFORE Installing The Mod or The Game Will Crash on Island Creation!**
+
 ### Atmosphere (Nintendo Switch & Accepted By Most Emulators)
 * Download "Atmosphere" version from [Releases](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/releases).
 * Extract the atmosphere folder onto the root of your SD card overwriting as needed.
