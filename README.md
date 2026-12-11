@@ -36,6 +36,11 @@ There are two supported ways of installing the mod and which one you use will li
 * Enable the mod in your emulators settings / mod settings.
 * If any files conflict with other mods please consult the "Merging & File Info" section below.
 
+### Patches
+* Simply extract over your installation of the mod allowing overwriting.
+* In the case of Emulators / Mod Managers setting the patch to load after or replace the mods files (win conflict) should work in place of actually overwriting the mods files. Please be aware that the success of installing via this method is ultimately dependent on the emulator / mod manager and can fail in some cases. If in doubt simply overwrite the mods files with those of the patch.
+* For details & differences between available patches please consult the [Available Patches Info ReadMe File](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/blob/main/patches/README.md).
+
 ### Merging & File Info
 * If you have conflicting files (from other mods) while merging, I would suggest reviewing the list of [common-conflicts](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/blob/main/FileInfo.md) to understand what each of these files does. These tend to be important for the mod's functionality, but if you prefer the function provided by another mod you may pick and choose which files to include.
 * Make sure to back up of your saves and make a backup of any mod you plan to before you delete / overwrite anything
@@ -44,7 +49,7 @@ There are two supported ways of installing the mod and which one you use will li
 
 ---
 # **Known / Unfixable Issues**
-* Flower plant icons replaced by new icons: This is essential until a means of adding new icons is available (likely via an exefs based approach or the like). As currently only replacement is possible.
+* Flower plant icons replaced by new icons: This is essential until a means of adding new icons is available (likely via an ExeFS based approach or the like). As currently only replacement is possible.
 * Crashing / failing to load texture / models if used with other texture replacement mods. ACNH requires a ResourceSizeTable.srsizetable that accounts for these sorts of changes and therefor you'll have to build your own with HeavensTool or the like otherwise ACNH will allocate memory wrong and crash / have loading issues.
 
 ---
@@ -52,9 +57,9 @@ There are two supported ways of installing the mod and which one you use will li
 Obviously some stuff had to change to get things working again. Thankfully though it's required much less in terms of breaking changes than expected. So I'll simply keep a list of the confirmed / expected differences from the original here for now.
 
 ### Added
-* **Stackable Items**: Fish, Insects, and Dive fish all stack now as do other things when possible like garbage (boots, tires. etc.) & clams.
-* **Buy Everything From Shopping Catalog**: Technically this is a feature I added for debugging (there's a lot of items added and testing them is hard since saved editors don't have their IDs, variants, etc.) but without using a save edited to have everything marked as found. This is functionally makes it so you can order anything you've previously found (made, purchased, etc.) before and with the vanilla limit of 5 items a day and gem tools run 72000 bells a tool (14400 for a gem) it feels fair enough. If at a latter date when I can confidently release a stable update I'll consider removing / adding a version without this if desire is there for it. **Important** Please don't buy quest items or things you obviously should from the catalog like bride building kits, wisp soul pieces, etc.
-* **More Usable Items In The Paradise Planning DLC**: I enabled more item types for usage in the Paradise Planning DLC / Photo Studio as honestly the whole point of them is customization and design so it kind of only made sense to do so. Besides some of the mods items use odd types behind the scene so they'd be unavailable for use is vacation homes and such otherwise. That said none of the new stuff breaks anything and it still follows the normal find it first to use it rule as in vanilla.
+* **Stackable Items**: Fish, Insects, and Dive fish all stack now as do other things when possible like garbage (boots, tires, etc.) & clams.
+* **Buy Everything From Shopping Catalog**: Technically this is a feature I added for debugging (there are a lot of items added and testing them is difficult since save editors don't have their IDs, variants, etc.). That said without using a save edited to have everything marked as found. This functionally makes it so you can order anything you've previously found (made, purchased, etc.) before and with the vanilla limit of 5 items a day and gem tools run 72000 bells a tool (14400 for a gem) it feels fair enough. If at a latter date when I can confidently release a stable update I'll consider removing / adding a version without this if desire is there for it. **Important** Please don't buy quest items or things you obviously should from the catalog like bride building kits, wisp soul pieces, etc.
+* **More Usable Items In The Paradise Planning DLC**: I enabled more item types for usage in the Paradise Planning DLC / Photo Studio as honestly the whole point of them is customization and design so it kind of only made sense to do so. Besides some of the mods items use odd types behind the scene so they'd be unavailable for use is vacation homes and such otherwise. That said none of the new stuff breaks anything, and it still follows the normal find it first to use it rule as in vanilla.
 
 ### Changed
 * **Bait Bulk Crafting**: Technically ACNH now supports bulk crafting natively, but I did attempt to port the changes over anyway.
@@ -64,7 +69,7 @@ Obviously some stuff had to change to get things working again. Thankfully thoug
 * **Stack limits**: Item stack limits have been increased to 254 AKA the hard limit (It's a 1 byte field and 255 / 0xFF is reserved so using it causes stacks to vanish or return to 1 randomly).
 
 ### Removed
-* **2 Bananas per Tree**: Relied on an external third-party exeFS patch that is no longer available.
+* **2 Bananas per Tree**: Relied on an external third-party ExeFS patch that is no longer available.
 * **Non-English Translations**: Omitted for now because I only speak English and manually porting localization files is too time-consuming (one of the most tedious parts of porting this mod actually). Community translation contributions are welcome down the line.
 
 ---
