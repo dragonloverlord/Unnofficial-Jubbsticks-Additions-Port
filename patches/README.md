@@ -13,6 +13,10 @@ Information regarding available patches and what they change.
 * Restores original Jubbsticks mods durability.
 * Makes all tools **EXCLUDING** gold tools breakable. Due to gemstone and silver tools sharing a durability setting with vanilla gold tools. They will also be unbreakable as was the case in the original Jubbsticks mod.
 
+### **Axes Minus Gold Durability**:
+* Everything's Unbreakable except axes excluding golden, silver, and gemstone axes.
+* Made by request and not an official patch per se.
+
 ### **2 Bananas Per Tree Patch**:
 * Restores the 2 bananas per tree functionality present in the original mod.
 * **Requires ACNH V3.0.3** as it's an ExeFS mod and as such can not be guaranteed to work on other ACNH V3.0.X releases outside ACNH V3.0.3 (Ex. 3.0.0, 3.0.1, 3.0.2).
