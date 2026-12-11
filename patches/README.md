@@ -13,7 +13,7 @@ Information regarding available patches and what they change.
 * Restores original Jubbsticks mods durability.
 * Makes all tools **EXCLUDING** gold tools breakable. Due to gemstone and silver tools sharing a durability setting with vanilla gold tools. They will also be unbreakable as was the case in the original Jubbsticks mod.
 
-### **Axes Minus Gold Durability**:
+### **Classic Durability**:
 * Everything's Unbreakable except axes excluding golden, silver, and gemstone axes.
 * Made by request. It basically makes ACNH tools behave as they did in previous entries with breakage only present in non-final tier axes.
 
