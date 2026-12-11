@@ -15,7 +15,7 @@ Information regarding available patches and what they change.
 
 ### **Axes Minus Gold Durability**:
 * Everything's Unbreakable except axes excluding golden, silver, and gemstone axes.
-* Made by request and not an official patch per se.
+* Made by request. It basically makes ACNH tools behave as they did in previous entries with breakage only present in non-final tier axes.
 
 ### **2 Bananas Per Tree Patch**:
 * Restores the 2 bananas per tree functionality present in the original mod.
