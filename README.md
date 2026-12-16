@@ -2,7 +2,7 @@
 An unofficial community preservation port of Jubbsticks Additions for Animal Crossing: New Horizons (ACNH), created to keep this wonderful mod playable on modern updates
 
 ---
-
+## **[Latest Mod Download](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/releases/latest)** | **[Optional Patches](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/releases/tag/UJAP-Optional-Patches)** | **[Report an Issue](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/issues/new/choose)**  
 ### ⚠️ **UNOFFICIAL BETA RELEASE**  
 
 This is a work-in-progress testing build, not an official release from Jubbsticks. It is based on collaborative work from August 2026 before IRL responsibilities pulled Jubbsticks away from the project. While it has been tested and is largely playable, expect rough edges. Back up your save data before installing.
@@ -26,12 +26,12 @@ There are two supported ways of installing the mod and which one you use will li
 ### **Regardless of Install Method, Device, or Emulator Make Sure To Have Made A Save And Have Completed The Tutorial BEFORE Installing The Mod or The Game Will Crash on Island Creation!**
 
 ### Atmosphere (Nintendo Switch & Accepted By Most Emulators)
-* Download "Atmosphere" version from **[Releases](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/releases)**.
+* Download "Atmosphere" version from **[Releases](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/releases/latest)**.
 * Extract the atmosphere folder onto the root of your SD card overwriting as needed.
 * If any files conflict with other mods please consult the "Merging & File Info" section below.
 
 ### Emulator Mod Manager (Preferred By Some Emulators)
-* Download "Emulator" version from **[Releases](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/releases)**.
+* Download "Emulator" version from **[Releases](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/releases/latest)**.
 * Extract "Unofficial Jubbsticks Additions Port" folder to your emulators mods folder.
 * Enable the mod in your emulators settings / mod settings.
 * If any files conflict with other mods please consult the "Merging & File Info" section below.
@@ -60,7 +60,7 @@ Obviously some stuff had to change to get things working again. Thankfully thoug
 
 ### Added
 * **Stackable Items**: Fish, Insects, and Dive fish all stack now as do other things when possible like garbage (boots, tires, etc.) & clams.
-* **Buy Everything From Shopping Catalog**: Technically this is a feature I added for debugging (there are a lot of items added and testing them is difficult since save editors don't have their IDs, variants, etc.). That said without using a save edited to have everything marked as found. This functionally makes it so you can order anything you've previously found (made, purchased, etc.) before and with the vanilla limit of 5 items a day and gem tools run 72000 bells a tool (14400 for a gem) it feels fair enough. If at a latter date when I can confidently release a stable update I'll consider removing / adding a version without this if desire is there for it. **Important** Please don't buy quest items or things you obviously should from the catalog like bride building kits, wisp soul pieces, etc.
+* **Buy Everything From Shopping Catalog**: Technically this is a feature I added for debugging (there are a lot of items added and testing them is difficult since save editors don't have their IDs, variants, etc.). That said without using a save edited to have everything marked as found. This functionally makes it so you can order anything you've previously found (made, purchased, etc.) before and with the vanilla limit of 5 items a day and gem tools run 72000 bells a tool (14400 for a gem) it feels fair enough. If at a latter date when I can confidently release a stable update I'll consider removing / adding a version without this if desire is there for it. **Important** Please don't buy quest items or things you obviously should from the catalog like bridge building kits, wisp soul pieces, etc.
 * **More Usable Items In The Paradise Planning DLC**: I enabled more item types for usage in the Paradise Planning DLC / Photo Studio as honestly the whole point of them is customization and design so it kind of only made sense to do so. Besides some of the mods items use odd types behind the scene so they'd be unavailable for use is vacation homes and such otherwise. That said none of the new stuff breaks anything, and it still follows the normal find it first to use it rule as in vanilla.
 
 ### Changed
