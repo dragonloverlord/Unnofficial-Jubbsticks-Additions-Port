@@ -26,20 +26,21 @@ There are two supported ways of installing the mod and which one you use will li
 ### **Regardless of Install Method, Device, or Emulator Make Sure To Have Made A Save And Have Completed The Tutorial BEFORE Installing The Mod or The Game Will Crash on Island Creation!**
 
 ### Atmosphere (Nintendo Switch & Accepted By Most Emulators)
-* Download "Atmosphere" version from [Releases](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/releases).
+* Download "Atmosphere" version from **[Releases](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/releases)**.
 * Extract the atmosphere folder onto the root of your SD card overwriting as needed.
 * If any files conflict with other mods please consult the "Merging & File Info" section below.
 
 ### Emulator Mod Manager (Preferred By Some Emulators)
-* Download "Emulator" version from [Releases](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/releases).
+* Download "Emulator" version from **[Releases](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/releases)**.
 * Extract "Unofficial Jubbsticks Additions Port" folder to your emulators mods folder.
 * Enable the mod in your emulators settings / mod settings.
 * If any files conflict with other mods please consult the "Merging & File Info" section below.
 
 ### Patches
+* **[Available Here](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/releases/tag/UJAP-Optional-Patches)**
 * Simply extract over your installation of the mod allowing overwriting.
 * In the case of Emulators / Mod Managers setting the patch to load after or replace the mods files (win conflict) should work in place of actually overwriting the mods files. Please be aware that the success of installing via this method is ultimately dependent on the emulator / mod manager and can fail in some cases. If in doubt simply overwrite the mods files with those of the patch.
-* For details & differences between available patches please consult the [Available Patches Info ReadMe File](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/blob/main/patches/README.md).
+* For additional details & differences between available patches as well as more in-depth and/or advanced details concerning the patches please consult the **[Available Patches Info ReadMe File](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/blob/main/patches/README.md)**.
 
 ### Merging & File Info
 * If you have conflicting files (from other mods) while merging, I would suggest reviewing the list of [common-conflicts](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/blob/main/FileInfo.md) to understand what each of these files does. These tend to be important for the mod's functionality, but if you prefer the function provided by another mod you may pick and choose which files to include.
@@ -51,6 +52,7 @@ There are two supported ways of installing the mod and which one you use will li
 # **Known / Unfixable Issues**
 * Flower plant icons replaced by new icons: This is essential until a means of adding new icons is available (likely via an ExeFS based approach or the like). As currently only replacement is possible.
 * Crashing / failing to load texture / models if used with other texture replacement mods. ACNH requires a ResourceSizeTable.srsizetable that accounts for these sorts of changes and therefor you'll have to build your own with HeavensTool or the like otherwise ACNH will allocate memory wrong and crash / have loading issues.
+* Crashing during the tutorial / initial island creation stage. This issue is common amongst many mods that make large numbers of changes to ACNH. The advised method of handling this issue is to simply disable / remove any installed mods until after you've completed the games tutorial and successfully saved your game.
 
 ---
 # **Differences & Feature Changes**
@@ -69,7 +71,7 @@ Obviously some stuff had to change to get things working again. Thankfully thoug
 * **Stack limits**: Item stack limits have been increased to 254 AKA the hard limit (It's a 1 byte field and 255 / 0xFF is reserved so using it causes stacks to vanish or return to 1 randomly).
 
 ### Removed
-* **2 Bananas per Tree**: Relied on an external third-party ExeFS patch that is no longer available.
-* **Non-English Translations**: Omitted for now because I only speak English and manually porting localization files is too time-consuming (one of the most tedious parts of porting this mod actually). Community translation contributions are welcome down the line.
+* ~~**2 Bananas per Tree**: Relied on an external third-party ExeFS patch that is no longer available.~~ **Restored**: Use either the ExeFS \ Skyline patch **[Available Here](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/releases/tag/UJAP-Optional-Patches)** or the Atmosphere Cheat Code **[Available Here](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/blob/main/patches/README.md)**
+* **Non-English Translations**: Removed for now because I only speak English and manually porting localization files is too time-consuming (one of the most tedious parts of porting this mod actually). Community translation contributions are always welcome though.
 
 ---
