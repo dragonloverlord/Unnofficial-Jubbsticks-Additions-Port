@@ -42,6 +42,9 @@ There are two supported ways of installing the mod and which one you use will li
 * In the case of Emulators / Mod Managers setting the patch to load after or replace the mods files (win conflict) should work in place of actually overwriting the mods files. Please be aware that the success of installing via this method is ultimately dependent on the emulator / mod manager and can fail in some cases. If in doubt simply overwrite the mods files with those of the patch.
 * For additional details & differences between available patches as well as more in-depth and/or advanced details concerning the patches please consult the **[Available Patches Info ReadMe File](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/blob/main/patches/README.md)**.
 
+### Mod Compatibility
+* **[Shops Always Open Mod](https://gamebanana.com/mods/724342) (V0.1.2 or higher)**: The mod is now natively compatible as long as you allow UJAP to win all conflicts / replace that mods `SNPC_slo_02_Commune.bfevfl` and `SNPC_fox_11_Commune_Lorrery.bfevfl` files with those of UJAP. In other words **install the Shops Always Open Mod first then overwrite it with UJAP**.
+
 ### Merging & File Info
 * If you have conflicting files (from other mods) while merging, I would suggest reviewing the list of **[common-conflicts](https://github.com/dragonloverlord/Unnofficial-Jubbsticks-Additions-Port/blob/main/FileInfo.md)** to understand what each of these files does. These tend to be important for the mod's functionality, but if you prefer the function provided by another mod you may pick and choose which files to include.
 * Make sure to back up of your saves and make a backup of any mod you plan to before you delete / overwrite anything
@@ -55,7 +58,7 @@ There are two supported ways of installing the mod and which one you use will li
 * Crashing during the tutorial / initial island creation stage. This issue is common amongst many mods that make large numbers of changes to ACNH. The advised method of handling this issue is to simply disable / remove any installed mods until after you've completed the games tutorial and successfully saved your game.
 
 ---
-# **Differences & Feature Changes**
+# **Significant Differences & Feature Changes**
 Obviously some stuff had to change to get things working again. Thankfully though it's required much less in terms of breaking changes than expected. So I'll simply keep a list of the confirmed / expected differences from the original here for now.
 
 ### Added
