@@ -25,7 +25,7 @@ Information regarding available patches and what they change.
 * Uses Quality of Life Enhancements `exefs\main.npdm` file instead of the default Skyline one in order to increase compatibility.
 * The Atmosphere cheat code below can be used in place of this patch should the use of an ExeFS mod be undesirable or impractical.
 ```
-[2 Bananas Per Tree Fix ACNH 3.0.3]
+[2 Bananas Per Tree Patch ACNH 3.0.3]
 04000000 0113B45C AA1303E0
 04000000 0113B460 94550899
 04000000 0113B464 B40000F4
