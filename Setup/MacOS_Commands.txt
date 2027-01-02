@@ -1,0 +1,7 @@
+# Eden
+eden="${XDG_DATA_HOME:-$HOME/.local/share}/eden"
+mkdir -p "$eden/load" && ln -s "$eden/load" "$eden/sdmc/load"
+
+# Ryujinx
+ryujinx="$HOME/Library/Application Support/Ryujinx"
+mkdir -p "$ryujinx/mods/contents" && ln -s "$ryujinx/mods/contents" "$ryujinx/sdcard/load"

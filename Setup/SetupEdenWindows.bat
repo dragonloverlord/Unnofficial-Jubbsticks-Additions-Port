@@ -1,0 +1,1 @@
+mklink /J "%APPDATA%\eden\sdmc\load" "%APPDATA%\eden\load"

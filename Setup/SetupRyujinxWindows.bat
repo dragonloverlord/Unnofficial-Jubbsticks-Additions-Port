@@ -1,0 +1,1 @@
+mklink /J "%APPDATA%\Ryujinx\sdcard\load" "%APPDATA%\Ryujinx\mods\contents"
